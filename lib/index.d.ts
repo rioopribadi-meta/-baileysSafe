@@ -9,4 +9,11 @@ export * from "./WAUSync/index.js";
 export { makeWASocket };
 export default makeWASocket;
 import makeWASocket from './Socket/index.js';
-//# sourceMappingURL=index.d.ts.map
+export * from './MessageBuilder/index.js';
+export * from './MessageBuilder/extras.js';
+export * from './MessageBuilder/metaai.js';
+export * from './MessageBuilder/bot-signature.js';
+export * from './Modded/index.js';
+export * from './Voip/index.js';
+export declare const cargarExtrasKage: () => Promise<any>;
+export { tokenizeCode } from './Utils/rich-message-utils.js';
